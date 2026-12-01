@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>NEON REEF — a glow-fish arcade harvest</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #020d16;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #wrap {
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    width: min(96vw, 960px);
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(55, 230, 255, 0.22), 0 0 0 1px rgba(55, 230, 255, 0.25);
+    background: #06222e;
+    cursor: crosshair;
+  }
+  #hint {
+    margin-top: 10px;
+    color: #7fb8c4;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="hint">WASD swim &nbsp;·&nbsp; MOUSE aim &nbsp;·&nbsp; HOLD CLICK fire &nbsp;·&nbsp; SPACE dash &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
